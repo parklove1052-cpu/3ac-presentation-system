@@ -1,0 +1,120 @@
+{
+  "_doc": "Hard evidence and customer references. Use these as 'trust anchors' on slides — logo walls, certification badges, customer count chips.",
+
+  "customers": {
+    "exclusive": [
+      {
+        "name": "Samsung Electronics",
+        "nameKo": "삼성전자",
+        "relationship": "100% 독점 공급",
+        "products": ["비스포크 큐브", "무풍에어컨", "냉장고 정수 디스펜서 80%", "에어컨 전기필터 공동특허"],
+        "duration": "10년+"
+      },
+      {
+        "name": "Coway",
+        "nameKo": "코웨이",
+        "relationship": "전 제품군 80%+",
+        "products": ["국내 공기청정기 1위 브랜드 전 제품군"],
+        "duration": "10년+ 장기 파트너십"
+      },
+      {
+        "name": "Amway Korea",
+        "nameKo": "암웨이 코리아",
+        "relationship": "한국 시장 독점",
+        "products": ["프리미엄 공기청정기 필터"]
+      }
+    ],
+    "global_inquiries": ["미국", "유럽", "동남아 (SEA, 판매 개시)"]
+  },
+
+  "co_development": [
+    {
+      "partner": "한온시스템 (Hanon Systems)",
+      "context": "글로벌 자동차 공조 시스템 1위",
+      "subject": "CO₂ 필터 시스템 공동 개발",
+      "status": "현재 진행 중"
+    },
+    {
+      "partner": "한국 정부",
+      "subject": "다수 R&D 정부 과제 수행 중",
+      "implication": "기술 외부 검증 및 신뢰도"
+    },
+    {
+      "partner": "SCG Thailand",
+      "subject": "CO2 removal filter 개발 (2024~)"
+    }
+  ],
+
+  "certifications": [
+    {
+      "body": "KOTITI Testing & Research Institute",
+      "number": "82264011100173",
+      "scope": "Modified ANSI/ASHRAE 52.2-2025",
+      "result": "PM0.3 86% 포집률 공인"
+    },
+    {
+      "body": "KOLAS",
+      "scope": "정부 공인 시험기관",
+      "applies_to": "3AC 단독 R&D 센터"
+    },
+    {
+      "body": "ASHRAE 145.2",
+      "scope": "VOC 제거 성능 국제 표준",
+      "result": "통과"
+    },
+    {
+      "body": "NSF Standard 42",
+      "scope": "Chlorine and particle removal",
+      "applies_to": "Carbon block water filter"
+    }
+  ],
+
+  "production_capacity": {
+    "annual_filter_capa": "1,500만개",
+    "current_annual_sales": "약 300만개",
+    "headroom": "약 5배",
+    "injection_molding_machines": 22,
+    "injection_tonnage_range": "250T ~ 1,300T"
+  },
+
+  "patents": {
+    "total": "50건+",
+    "annual_average_since_2013": 8.7,
+    "breakdown": {
+      "patent": "89 (registered 53 + applied 26)",
+      "utility": "2 (registered 1)",
+      "design": "11 (registered)",
+      "trademark": "3 (registered)"
+    }
+  },
+
+  "global_presence": {
+    "korea": {
+      "hq": "서울",
+      "rd_center": "용인 (KOLAS 인증)",
+      "plant_1": "평택 (주요 양산)",
+      "plant_2": "정읍 (스마트팩토리)"
+    },
+    "thailand": {
+      "plant": "Sriracha (방콕 항구 30분)",
+      "facilities": "사출 22대, HEPA·탈취 라인, EMS 완제품 라인",
+      "strategic_value": "탈중국 공급망 → 관세 리스크 헤지"
+    },
+    "export_countries": "50+"
+  },
+
+  "history_milestones": [
+    { "year": 2007, "event": "3AC Co., Ltd. 설립" },
+    { "year": 2008, "event": "삼성전자 거래 개시" },
+    { "year": 2009, "event": "Coway 거래 개시" },
+    { "year": 2011, "event": "1공장 + R&D 설립" },
+    { "year": 2013, "event": "3AC Thailand 설립" },
+    { "year": 2017, "event": "2공장 (정읍) 설립, 매출 USD 20M" },
+    { "year": 2018, "event": "GE USA 거래 개시" },
+    { "year": 2020, "event": "Amway Korea 거래 개시" },
+    { "year": 2021, "event": "삼성 공기청정기 EMS Thailand 시작" },
+    { "year": 2023, "event": "Amway 공기청정기 EMS Thailand 시작" },
+    { "year": 2024, "event": "Coway 공기청정기 EMS Thailand 시작, 매출 USD 100M" },
+    { "year": 2025, "event": "SCG Thailand CO₂ removal filter 시작" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "_doc": "Every number listed here MUST animate (count-up, draw-on, or reveal). Slide-level grouping shows where each number appears. Color tokens reference design-tokens/colors.css.",
+
+  "hero_summary": [
+    {
+      "value": 500,
+      "suffix": "%",
+      "label": "7년 누적 매출 성장률",
+      "labelEn": "7-year revenue growth",
+      "color": "air-cyan",
+      "slide": 3,
+      "duration_ms": 2000,
+      "easing": "precise",
+      "emphasis": "primary"
+    },
+    {
+      "value": 86,
+      "suffix": "%",
+      "label": "KOTITI 공인 PM0.3 포집률",
+      "labelEn": "KOTITI-certified PM0.3 capture",
+      "color": "air-cyan",
+      "slide": 3,
+      "duration_ms": 1800,
+      "easing": "precise",
+      "emphasis": "primary"
+    },
+    {
+      "value": 22,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "경쟁사 대비 CO₂ 흡착 효율",
+      "labelEn": "vs competitor CO₂ adsorption",
+      "color": "lime-energy",
+      "slide": 3,
+      "duration_ms": 1500,
+      "easing": "precise",
+      "emphasis": "primary"
+    },
+    {
+      "value": 1000000,
+      "suffix": "+",
+      "displayFormat": "1M+",
+      "label": "삼성·코웨이 양산 실적",
+      "labelEn": "Samsung & Coway track record",
+      "color": "air-cyan",
+      "slide": 3,
+      "duration_ms": 2000,
+      "easing": "precise",
+      "emphasis": "primary"
+    }
+  ],
+
+  "company": [
+    { "value": 70, "suffix": "%", "label": "국내 공기청정기 필터 시장 점유율", "slide": 6, "color": "air-cyan" },
+    { "value": 100, "suffix": "%", "label": "삼성전자 독점 공급", "slide": 6, "color": "air-cyan" },
+    { "value": 80, "suffix": "%+", "label": "Coway 전 제품군", "slide": 6, "color": "air-cyan" },
+    { "value": 20, "prefix": "USD ", "suffix": "M", "label": "2017 매출", "slide": 7, "color": "trust-steel" },
+    { "value": 100, "prefix": "USD ", "suffix": "M", "label": "2024 매출", "slide": 7, "color": "air-cyan", "emphasis": "secondary" },
+    { "value": 50, "suffix": "+개국", "label": "수출 국가", "slide": 7, "color": "lime-energy" },
+    { "value": 15000000, "displayFormat": "1,500만개", "label": "연간 생산 CAPA", "slide": 7, "color": "air-cyan" },
+    { "value": 50, "suffix": "+", "label": "총 보유 특허", "slide": 8, "color": "lime-energy", "emphasis": "secondary" },
+    { "value": 8.7, "suffix": "건/년", "decimals": 1, "label": "연평균 특허 등록", "slide": 8, "color": "lime-energy" },
+    { "value": 2.2, "suffix": "%", "decimals": 1, "label": "매출 대비 R&D 투자", "slide": 8, "color": "lime-energy" },
+    { "value": 22, "suffix": "대", "label": "태국 사출 성형기", "slide": 9, "color": "trust-steel" }
+  ],
+
+  "cabin_filter": [
+    { "value": 54, "suffix": "%", "label": "Sample #1 PM0.3", "slide": 11, "color": "trust-steel" },
+    { "value": 67, "suffix": "%", "label": "Sample #2 PM0.3", "slide": 11, "color": "trust-steel" },
+    { "value": 86, "suffix": "%", "label": "Sample #3 PM0.3 ★", "slide": 11, "color": "air-cyan", "emphasis": "secondary" },
+    { "value": 86, "suffix": "%", "label": "PM0.3 포집률", "slide": 12, "color": "air-cyan", "emphasis": "primary" },
+    { "value": 32, "prefix": "+", "suffix": "%p", "label": "일반 제품 대비 격차", "slide": 12, "color": "lime-energy" },
+    { "value": 99, "suffix": ".9%", "label": "황색 포도상구균 사멸", "slide": 14, "color": "air-cyan" },
+    { "value": 99, "suffix": ".9%", "label": "MS2 바이러스 제거", "slide": 14, "color": "air-cyan" },
+    { "value": 99, "suffix": ".9%", "label": "HCoV-OC43 코로나 제거", "slide": 14, "color": "air-cyan" },
+    { "value": 98.8, "prefix": ">", "suffix": "%", "decimals": 1, "label": "꽃가루 알레르겐 제거", "slide": 14, "color": "air-cyan" },
+    { "value": 9, "suffix": "배", "label": "차량 내 세균 밀도 = 화장실의", "slide": 14, "color": "alert-coral" },
+    { "value": 15, "prefix": "+", "suffix": "%", "label": "악취 제거율 향상", "slide": 15, "color": "lime-energy" }
+  ],
+
+  "co2_filter": [
+    { "value": 30000, "displayFormat": "30,000", "suffix": "명", "label": "美 졸음운전 사망자 (2017–2021)", "slide": 17, "color": "alert-coral", "emphasis": "primary", "duration_ms": 2500 },
+    { "value": 3000, "suffix": "+ ppm", "label": "1시간 주행 시 차내 CO₂", "slide": 17, "color": "alert-coral" },
+    { "value": 1000, "suffix": " ppm", "label": "ASHRAE 권고 기준", "slide": 17, "color": "trust-mid" },
+    { "value": 56.4, "suffix": " mg/g", "decimals": 1, "label": "3AC 흡착 용량", "slide": 18, "color": "air-cyan", "emphasis": "secondary" },
+    { "value": 46.1, "suffix": " mg/g", "decimals": 1, "label": "경쟁사 흡착 용량", "slide": 18, "color": "trust-steel" },
+    { "value": 22, "prefix": "+", "suffix": "%", "label": "흡착 효율 우위", "slide": 18, "color": "lime-energy", "emphasis": "primary" },
+    { "value": 80, "prefix": "→ ", "suffix": "%", "label": "3개월 후 재생 효율", "slide": 18, "color": "air-cyan" },
+    { "value": 70, "suffix": "°C", "label": "재생 온도 (차량 폐열)", "slide": 18, "color": "lime-energy" },
+    { "value": 110, "suffix": " mt", "label": "수명 2년 CO₂ 제거량", "slide": 21, "color": "lime-energy", "emphasis": "secondary" },
+    { "value": 30, "suffix": "대", "label": "차량 연간 배출량 상쇄", "slide": 21, "color": "lime-energy" },
+    { "value": 40, "suffix": "%", "label": "HVAC 에너지 절감", "slide": 21, "color": "lime-energy", "emphasis": "primary" }
+  ],
+
+  "set_business": [
+    { "value": 10, "prefix": "$", "suffix": "↓", "label": "엔트리 라인 가격", "slide": 24, "color": "air-cyan" },
+    { "value": 80, "prefix": "$", "suffix": "+", "label": "프리미엄 라인 ASP", "slide": 24, "color": "air-cyan" },
+    { "value": 95, "suffix": "%+", "label": "PM2.5 분진 제거", "slide": 25, "color": "air-cyan" },
+    { "value": 30, "suffix": "%↓", "label": "외주 대비 단가 절감", "slide": 27, "color": "lime-energy" },
+    { "value": 1000000, "suffix": "+", "displayFormat": "100만대+", "label": "삼성·코웨이 양산 실적", "slide": 27, "color": "air-cyan", "emphasis": "primary" }
+  ]
+}

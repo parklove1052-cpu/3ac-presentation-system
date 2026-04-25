@@ -1,0 +1,66 @@
+/* 3AC Presentation System — Color Tokens (CSS Custom Properties)
+ * Premium B2B automotive — dark-first 3D graphics palette
+ * Use these via Tailwind classes (see tailwind.config.js) or directly in CSS.
+ */
+
+:root {
+  /* Background depth scale — use as gradient endpoints for slides */
+  --bg-deep: #04070D;       /* darkest — slide bg base */
+  --bg-elev: #0B1426;       /* elevated cards / panels */
+  --bg-glass: #0E1A30;      /* glass morphism overlay */
+
+  /* PRIMARY ACCENT — "air / filter / clean" cyan
+   * Used for: hero animated numbers, KOTITI 86% callouts, filter draw-on lines */
+  --air-cyan: #00D4FF;
+  --air-cyan-dim: #0891B2;
+
+  /* SECONDARY ACCENT — "ESG / energy / lime"
+   * Used for: carbon neutral stats, energy savings (40%), patent counts */
+  --lime-energy: #B5FF3A;
+  --lime-dim: #84CC16;
+
+  /* CRITICAL POP — coral
+   * Used SPARINGLY for: 30,000 drowsy-driving deaths, danger callouts, before/after deltas */
+  --alert-coral: #FF6B6B;
+  --alert-coral-dim: #DC2626;
+
+  /* TRUST / NEUTRAL */
+  --trust-steel: #A0AEC0;   /* body text on dark */
+  --trust-mid: #5C677D;     /* secondary / caption text */
+  --trust-line: #1E2A3F;    /* hairlines, dividers, table borders */
+
+  --pure-white: #F4F4F8;    /* headlines on dark */
+}
+
+/* Usage RULES — break these and the deck looks generic */
+
+/*
+ * 1. NEVER apply more than ONE accent per slide.
+ *    Cyan OR Lime OR Coral. Never two together except for explicit comparison charts.
+ *
+ * 2. NEVER use accent colors for body text — accents = numbers, lines, key shapes only.
+ *
+ * 3. Background is ALWAYS dark (--bg-deep or --bg-elev). No white slides.
+ *    Title slides may use a black-to-deep-navy gradient.
+ *
+ * 4. Glass morphism cards use background-color: var(--bg-glass) + backdrop-filter: blur(20px)
+ *    + 1px border in rgba(255,255,255,0.06). Use for KPI grouping ONLY.
+ *
+ * 5. Three intensity levels for cyan:
+ *    - Full #00D4FF: hero number, current emphasis
+ *    - Dim #0891B2: secondary support data
+ *    - Glow shadow: 0 0 40px rgba(0,212,255,0.4) on hero numbers
+ */
+
+/* Pre-built gradients — paste these as backgrounds */
+.gradient-hero {
+  background: radial-gradient(ellipse at top, #0B1426 0%, #04070D 70%);
+}
+
+.gradient-cyan-glow {
+  background: radial-gradient(circle at center, rgba(0,212,255,0.15) 0%, transparent 60%);
+}
+
+.gradient-lime-glow {
+  background: radial-gradient(circle at center, rgba(181,255,58,0.12) 0%, transparent 60%);
+}
