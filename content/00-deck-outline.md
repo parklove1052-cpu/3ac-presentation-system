@@ -1,42 +1,74 @@
 # Deck Outline — 27 slides
 
-> Total: 27 slides (within 25–30 range)
-> Pacing: ~3 sec per number animation, ~30 sec per content slide → est. 13–15 min run-through
+## 톤 선언 (이 파일이 모든 슬라이드 톤을 지배함)
 
-| # | Slide | Type | Hero element |
-|---|-------|------|--------------|
-| 1 | Cover | Title | 3D filter particle field, 3AC logo reveal |
-| 2 | TOC (Contents) | Index | 4-pillar diagram |
-| 3 | Executive Summary | Hero stat grid | 4 hero numbers (500% / 86% / 22% / 1M+) |
-| 4 | PART 1 — Company | Section divider | 3D vertical-integration molecule |
-| 5 | What makes 3AC different | 4-stage flow | Vertical pipeline visualization |
-| 6 | Market dominance | Logo wall + stat | Samsung 100% / Coway 80% / Amway exclusive |
-| 7 | Growth trajectory | Animated line chart | USD 20M → 100M curve draws |
-| 8 | R&D capability | Stat callouts | 50+ patents, 8.7/yr, KOLAS |
-| 9 | Global production | Map | Korea + Thailand twin hubs |
-| 10 | PART 2 — Cabin Filter | Section divider | 3D filter cross-section |
-| 11 | Product portfolio | 3-card lineup | 54% / 67% / 86% comparison |
-| 12 | KOTITI test results | Animated bar chart | 86% vs 54% with delta |
-| 13 | Real product photo | Image showcase | 3AC actual cabin filter photos |
-| 14 | Antibacterial solution | Risk + solution split | 99.9% kill rates animated |
-| 15 | Deodorization & VOC | Standard-gap opportunity | "First mover defines standard" |
-| 16 | PART 3 — CO₂ Filter | Section divider | 3D CO₂ molecule absorption animation |
-| 17 | Drowsy driving stat | Critical hero stat | "30,000 deaths" coral coral coral |
-| 18 | 3AC adsorption tech | Mechanism diagram | Silica + Amine reaction animated |
-| 19 | Hanon Systems co-dev | Trust + market | Logo + 3-region map |
-| 20 | Dual / Rotary system | Side-by-side compare | Animated regen cycle |
-| 21 | ESG impact | Carbon offset visualization | 110mt = 30 cars worth |
-| 22 | Co-development proposal | 4-step process flow | Drawing connector lines |
-| 23 | PART 4 — Set Business | Section divider | Product family showcase |
-| 24 | Market positioning | Matrix | 3-tier price × car class |
-| 25 | Entry tier ($10↓) | Cost breakdown | "Why $10 is possible" |
-| 26 | Premium armrest | Motrex compare + 3AC offer | Feature checklist animation |
-| 27 | Closing — Partnership | Hero call-to-action | All 4 pillars rejoin, contact |
+> **청자**: 현대·기아 구매·R&D 임원진. 필터 산업·자동차 부품 시장의 기본은 이미 알고 있는 분들.
+> **어투**:
+> - "저희가 보기에는 ~ 가 강점이라고 생각합니다"
+> - "~ 라고 판단하고 있습니다"
+> - "현대·기아 측에서도 이미 인지하고 계실 텐데"
+> - "~ 형태가 자연스럽지 않을까 보고 있습니다"
+>
+> **금지 어투**:
+> - "왜 X가 위험한가" / "왜 X가 가능한가" — 질문형 헤드라인
+> - "지금 움직여야 하는 이유" — 청자 압박
+> - "선점 기회" — 마케팅 슬로건성 표현
+> - "최고", "독보적", "압도적" — 자기과시
+> - 정의·해설 (예: "캐빈필터란 ~~")
 
-## Animation budget per slide type
+---
 
-- **Hero stat** (3, 17): 4 sec animation budget
-- **Section divider** (4, 10, 16, 23): 5 sec budget — most cinematic moments
-- **Comparison chart** (12, 18, 20): 3 sec
-- **Process flow** (5, 22): 2.5 sec
-- **Content slide** (others): 1.5 sec
+## 27장 슬라이드 구조
+
+| # | 슬라이드 | 유형 | 핵심 시각 |
+|---|---------|------|-----------|
+| 1 | 표지 | Title | 3D 필터 입자 셰이더 + 3AC 로고 |
+| 2 | 목차 | Index | 4-pillar 다이어그램 |
+| 3 | Executive Summary | Hero stat | 4 숫자: 500% / 86% / +22% / 1M+ |
+| 4 | PART 1 — 회사 | Section | 3D 수직계열화 시각화 |
+| 5 | 수직계열화 구조 | Flow | 4단계 파이프라인 |
+| 6 | 시장 포지션 | Logo + 표 | 삼성·코웨이·암웨이 + 비고 |
+| 7 | 성장 궤적 | Chart | USD 20M → 100M 라인 드로잉 |
+| 8 | R&D 영역 | Stat + 표 | 50+ 특허, 8.7/년, 영역별 |
+| 9 | 글로벌 생산 | Map | 한국 + 태국 |
+| 10 | PART 2 — 캐빈 필터 | Section | 3D 필터 단면 |
+| 11 | 라인업 (3종) | Card | 54%/67%/86% 비교 |
+| 12 | KOTITI 시험 데이터 | Chart | 86% vs 54% 막대 |
+| 13 | 양산 실물 | Photo | 3AC 필터 사진 1~2장 |
+| 14 | 항균·항바이러스 미디어 | Stat 그리드 | 99.9% × 5 |
+| 15 | 탈취·VOC 영역 제안 | 비교 표 | 가전 KS vs 자동차 부재 |
+| 16 | PART 3 — CO₂ 필터 | Section | 3D CO₂ 분자 흡착 |
+| 17 | 차량 내 CO₂ 데이터 | 절제된 stat | 30,000 / 3,000ppm / 1,000ppm |
+| 18 | 3AC 흡착 기술 | 다이어그램 + 비교표 | 메커니즘 + 7개 항목 비교 |
+| 19 | 한온 공동개발 + 시장 | 표 | 지역별 현황 |
+| 20 | 적용 방식 | 듀얼 vs 로터리 | 두 옵션 카드 |
+| 21 | 환경·에너지 측면 | Stat | 110mt / 40% / CO₂ 자원화 |
+| 22 | 공동개발 프로세스 | 4-step flow | STEP 01-04 + 형태 옵션 |
+| 23 | PART 4 — 세트 사업 | Section | 제품 패밀리 |
+| 24 | 시장 위치 | 매트릭스 | 3-tier × 차종 |
+| 25 | 엔트리 라인 | 표 | 구성요소 + 스펙 |
+| 26 | 프리미엄 (암레스트) | 비교 표 | Motrex vs 3AC 가능 영역 |
+| 27 | 인하우스 양산 인프라 | List | 사출·필터·EMS·벤더 |
+
+> 마지막 슬라이드 28 (선택): "다음 단계 — 스마트팩토리 실사 + 통합 스펙 협의" 정도. 결론 슬라이드는 절제하고, 마무리 멘트는 발표자 코멘트로.
+
+---
+
+## 애니메이션 예산 (슬라이드 유형별)
+
+- Hero stat 슬라이드 (3, 17): 4초 budget
+- 섹션 디바이더 (4·10·16·23): 5초 — 가장 시네마틱
+- 비교 차트 (12, 18, 20): 3초
+- 프로세스 flow (5, 22): 2.5초
+- 일반 본문: 1.5초
+
+---
+
+## 문장 톤 표준 — 자주 쓸 패턴 4가지
+
+1. **사실 공유**: "현 시점 ~ 상태입니다."
+2. **판단 공유**: "저희가 보기에는 ~ 라고 판단합니다."
+3. **공감 베이스**: "현대·기아 측에서도 이미 ~ 를 인지하고 계실 것으로 봅니다."
+4. **제안**: "~ 형태가 자연스럽지 않을까 보고 있습니다."
+
+이 4개 패턴 안에서만 헤드라인·본문 구성. 그 외 어투 모두 회피.

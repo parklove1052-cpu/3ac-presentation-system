@@ -4,7 +4,30 @@
 
 ## The one-line brief
 
-**Premium B2B automotive proposal that feels like an OEM tier-1 supplier briefing a Hyundai/Kia executive — not like a startup pitch.**
+**Premium B2B automotive proposal that feels like a tier-1 supplier presenting to a Hyundai/Kia executive who already knows the industry — not like a startup pitch and not like a 101 lecture.**
+
+## Voice (binding)
+
+This deck is a conversation between two companies that already understand each other's domain. The reader is a Hyundai/Kia procurement or R&D executive who knows:
+- the cabin filter market and its current standards (and gaps)
+- EV thermal management constraints
+- their own brand pain points and pipeline pressures
+
+So the deck does NOT explain. It shares facts and judgments.
+
+**Approved voice patterns** (use these on every slide):
+- "저희가 보기에는 ~ 가 강점이라고 생각합니다"
+- "~ 라고 판단하고 있습니다"
+- "현대·기아 측에서도 이미 인지하고 계실 텐데"
+- "~ 형태가 자연스럽지 않을까 보고 있습니다"
+- "저희가 알기로는 ~"
+
+**Forbidden voice patterns** (reject on sight):
+- Question headlines: "왜 X가 위험한가", "왜 X가 가능한가"
+- Pressure phrases: "지금 움직여야 하는 이유", "선점 기회"
+- Self-aggrandizing: "최고", "독보적", "압도적", "압도적 우위"
+- Definitional teaching: any sentence that defines a term the reader already knows
+- Marketing slogans: "함께 만드는 미래", "공동 가치 창출"
 
 ## Mood references (compose mentally before designing)
 
@@ -137,10 +160,10 @@ Each node scales in on its line's arrival
 
 ## What "good" looks like (final check)
 
-When the user runs through the deck, they should:
-- Lean forward at slides 3, 12, 17, 18 (the hero stat moments)
-- Whisper "wow" at slides 4, 16 (the section dividers)
-- Trust the data on slides 6, 8, 19 (logos + certifications + Hanon)
-- Walk away saying ONE thing: "These guys are the only ones doing all of this in Korea."
+The Hyundai/Kia executive walking through this deck should feel:
+- "이 회사 데이터가 단단하다" (slides 3, 12, 17, 18)
+- "한온시스템과 이미 묶여 있네" (slide 19)
+- "구조적으로 한국에서 같은 셋업이 없네" (slides 5, 6, 9)
+- "어투가 우리를 알고 있다는 느낌이다" (every slide)
 
-If any slide doesn't push toward that final sentence, cut it.
+If any slide makes the executive feel they are being lectured, cut or rewrite it.

@@ -74,7 +74,7 @@
     { "value": 99, "suffix": ".9%", "label": "MS2 바이러스 제거", "slide": 14, "color": "air-cyan" },
     { "value": 99, "suffix": ".9%", "label": "HCoV-OC43 코로나 제거", "slide": 14, "color": "air-cyan" },
     { "value": 98.8, "prefix": ">", "suffix": "%", "decimals": 1, "label": "꽃가루 알레르겐 제거", "slide": 14, "color": "air-cyan" },
-    { "value": 9, "suffix": "배", "label": "차량 내 세균 밀도 = 화장실의", "slide": 14, "color": "alert-coral" },
+    { "value": 99, "suffix": ".9%", "label": "Klebsiella pneumoniae 사멸", "slide": 14, "color": "air-cyan" },
     { "value": 15, "prefix": "+", "suffix": "%", "label": "악취 제거율 향상", "slide": 15, "color": "lime-energy" }
   ],
 
